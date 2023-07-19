@@ -1,4 +1,4 @@
-## Users
+## Users stories
 
 ### Sign Up
 
@@ -66,91 +66,64 @@
 * As a logged in user, I want to be able to add new boards
   * When I'm on the all pages:
     * I can click "Add a a board" to view an Add Board page with a clearly laid out form
-    * I can enter the title , a description, and 
+    * I can enter the title  and description 
   * When I enter invalid data on the form:
     * I would like the website to inform me of the validations I failed to pass, and clear the form
 
-### Viewing Expenses
+### Viewing Boards
 
-* As a logged in user, I want to be able to view all of my expenses (settled and unsettled) and payments
-  * When I'm on the `/all` page:
-    * I can view the ten most recently posted expenses and payments
+* As a logged in user, I want to be able to view all of my boards
+  * When I'm on the `/boards` page:
+    * I can view all boards created by myself
 
-* As a logged in user, I want to be able to view specific expenses for a friend on their Friend Page
-  * When I'm on the `/friends/:id` page:
-    * I can click on a unsettled expense to view additional information and comments
-    * I can click on "Show settled expenses" to view additional expenses
+* As a logged in user, I want to be able to view specific board  on Board Page
+  * When I'm on the `/boards/:id` page:
+    * I can view all pins for specific board
+    
 
 ### Updating Expenses
 
-* As a logged in user, I want to be able to update the description and/or amount of an expense
-  * When I'm on the `/all`, or `/friends/:id` pages:
-    * I can click on a unsettled expense to click on "Edit expense", and view an Edit Expense modal with a clearly laid out form
+* As a logged in user, I want to be able to update the description and title of specific board
+  * When I'm on the `/boards/:id` page:
+    * I can click  on "Edit board", and view an Edit Board page with a clearly laid out form
     * I can change the description and/or amount
   * When I enter invalid data on the form:
     * I would like the website to inform me of the validations I failed to pass, and reset the form to the original data
 
-### Deleting Expenses
+### Deleting Boards
 
-* As a logged in user, I want to be able to delete an expense by clicking a button that appears on each expense listing
-  * When I'm on the `/all`, or `/friends/:id` pages:
-    * I can click the red X button to permanently delete an expense
+* As a logged in user, I want to be able to delete a board by clicking a button that appears on each board listing
+  * When I'm on the  `/boards/:id` pages:
+    * I can click the red DELETE button to permanently delete a board
 
-## Bills
-
-### Creating Bills
-
-* As a logged in user, I want to be able to create a bill
-  * A bill gets created whenever I add a new friend
-
-### Viewing Bills
-
-* As a logged in user, I want to be able to see all of my bills
-  * When I'm on the `/dashboard` page:
-    * I can view all my positive bills under "You Owe"
-    * I can view all my negative bills under "You Are Owed"
-
-### Updating Bills
-
-* As a logged in user, I want to be able to edit a bill
-  * A bill gets updated whenever I charge or get charged an expense, or when an expense gets updated
-
-* As a logged in user, I want to be able to "delete" a bill
-  * A bill of positive value gets deleted when it is settled up in its entirety (no partial payments)
-  * When I'm on any page (excluding the `/signup` or `/login` pages):
-    * I can click "Settle up" to view a Settle Up modal with a clearly laid out form
-    * I can enter the name of a friend which I have a positive bill amount for (auto-populates when clicking "Settle up" from a Friend Page)
-    * The payment amount auto-populates to the entire bill amount
-  * When I enter invalid data on the form:
-    * I would like the website to inform me of the validations I failed to pass, and clear the form
 
 ## Comments
 
 ### Creating Comments
 
-* As a logged in user, I want to be able to add comments to an expense
-  * When I'm on the `/all`, or `/friends/:id` pages:
-    * I can click on an expense to enter my comment and click "Post"
+* As a logged in user, I want to be able to add comments to a pin
+  * When I'm on  `/pin/:id` page:
+    * I can click on a pin to enter my comment and click "Post" button
   * When I enter invalid data on the form:
     * I would like the website to inform me of the validations I failed to pass, and clear the form
 
 ### Viewing Comments
 
-* As a logged in user, I want to be able to view comments of an expense
-  * When I'm on the `/all`, or `/friends/:id` pages:
-    * I can click on an expense to view all of its comments
+* As a logged in user, I want to be able to view comments of a pin
+  * When I'm on the `/pins/:id` pages:
+    * I can click on a pin to view all of its comments
 
 ### Updating Comments
 
-* As a logged in user, I want to be able to edit my comments of an expense
-  * When I'm on the `/all`, or `/friends/:id` pages:
-    * I can click on an expense to view all of its comments and click the gray pencil button to open an Edit Comment modal with a clearly laid out form
+* As a logged in user, I want to be able to edit my comments of a pin
+  * When I'm on the `/pins/:id` page:
+    * I can click on a pin to view all of its comments and click the gray pencil button to open an Edit Comment page with a clearly laid out form
     * I can change the comment
   * When I enter invalid data on the form:
     * I would like the website to inform me of the validations I failed to pass, and reset the form to the original data
 
 ### Deleting Comments
 
-* As a logged in user, I want to be able to delete my comments of an expense
-  * When I'm on the `/all`, or `/friends/:id` pages:
-    * I can click on an expense to view all of its comments and click the red X button to permanently delete a comment
+* As a logged in user, I want to be able to delete my comments of a pin
+  * When I'm on the  `/pins/:id` page:
+    * I can click on a pin to view all of its comments and click the red X button to permanently delete a comment
